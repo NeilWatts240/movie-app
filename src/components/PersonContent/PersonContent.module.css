@@ -1,0 +1,64 @@
+.personContent {
+  background: white;
+  border-radius: 20px;
+  padding: 28px;
+  color: #1a1a1a;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 24px;
+  margin: 24px 0;
+  padding: 20px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detailLabel {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detailValue {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.detailLink {
+  font-size: 0.9rem;
+  color: #f5c518;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.bioSection {
+  margin-top: 20px;
+}
+
+.bioPreview {
+  line-height: 1.7;
+  color: #333;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.bioButton {
+  background: none;
+  border: none;
+  color: #f5c518;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 0;
+}

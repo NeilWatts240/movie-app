@@ -1,0 +1,10 @@
+.movieContent {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.movieContent * {
+  color: white;
+}

@@ -1,0 +1,44 @@
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  /* Убираем position: relative и z-index */
+}
+
+.content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.leftColumn {
+  flex-shrink: 0;
+  width: 300px;
+  position: sticky;
+  top: 20px;
+}
+
+.centerColumn {
+  flex: 1;
+  min-width: 0;
+}
+
+.rightColumn {
+  flex-shrink: 0;
+  width: 280px;
+  position: sticky;
+  top: 20px;
+}
+
+@media (max-width: 1000px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .leftColumn,
+  .rightColumn {
+    width: 100%;
+    max-width: 400px;
+    position: static;
+  }
+}

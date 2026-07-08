@@ -1,0 +1,44 @@
+.sectionTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 28px 0 16px 0;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #f5c518;
+  display: inline-block;
+  color: white;
+}
+
+.sectionTitle:first-of-type {
+  margin-top: 0;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 24px;
+  margin: 20px 0;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.infoLabel {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.infoValue {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: white;
+}
+
+.overview {
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  margin-top: 16px;
+}

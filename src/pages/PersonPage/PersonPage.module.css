@@ -1,0 +1,117 @@
+body {
+  background: linear-gradient(200deg, #0a0a0a 0%, #1a1a1a 70%, #f5c518 200%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.photoSection {
+  flex-shrink: 0;
+  width: 300px;
+}
+
+.infoSection {
+  flex: 1;
+  min-width: 0;
+}
+
+.name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 24px;
+  margin: 20px 0;
+  padding: 16px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detailLabel {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+}
+
+.detailValue {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: white;
+}
+
+.detailLink {
+  font-size: 0.9rem;
+  color: #f5c518;
+  text-decoration: none;
+}
+
+.detailLink:hover {
+  text-decoration: underline;
+}
+
+.bioSection {
+  margin-top: 20px;
+}
+
+.bioPreview {
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.bioButton {
+  background: none;
+  border: none;
+  color: #f5c518;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.bioButton:hover {
+  opacity: 0.7;
+}
+
+.sidebarWrapper {
+  flex-shrink: 0;
+  width: 280px;
+}
+
+.showMoreButton {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 40px;
+  color: #f5c518;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.showMoreButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

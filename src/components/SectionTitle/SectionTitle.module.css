@@ -1,0 +1,8 @@
+.title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 24px 0 16px 0;
+  border-bottom: 2px solid #f5c518;
+  display: inline-block;
+  padding-bottom: 4px;
+}
